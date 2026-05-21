@@ -179,12 +179,6 @@ EEPROM.h
 
 ---
 
-# Vídeo Explicativo
-
-Adicionar link do vídeo aqui.
-
----
-
 # FIAP
 
 Projeto acadêmico desenvolvido para a disciplina:
