@@ -142,7 +142,7 @@ O sensor LDR possui calibração automática dinâmica para adaptação ao ambie
 
 # Simulação Wokwi
 
-Adicionar link da simulação aqui.
+(https://wokwi.com/projects/464653128920643585)
 
 ---
 
